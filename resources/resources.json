@@ -3346,6 +3346,48 @@
         "added_at": "2026-07-10"
       },
       "featured": true
+    },
+    {
+      "id": "vivytv",
+      "name": "vivyTV",
+      "url": "https://vivyv.com",
+      "category": "online_video",
+      "summary": "自己做的一个看番小站，不打广告，没弹窗，打开就能看。一个人维护。",
+      "summary_short": "无广告无弹窗的看番小站，打开就能看",
+      "tags": [
+        "动漫",
+        "无广告"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "free",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 3,
+        "speed": 4,
+        "clean": 5,
+        "stable": 3,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "low",
+        "privacy": "unknown",
+        "payment": "low"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-14",
+        "method": "manual",
+        "notes": "站长本人推荐收录；无广告、无弹窗，打开即可观看。一个人维护，稳定性待观察。"
+      },
+      "source": {
+        "submitted_by": "@khk11030808-cmd",
+        "added_at": "2026-12-14"
+      }
     }
   ]
 }
